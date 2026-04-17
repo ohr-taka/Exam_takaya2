@@ -18,6 +18,7 @@ public class Dao {
 	 * @throws Exception
 	 */
 	public Connection getConnection() throws Exception {
+		//DAOコメント追加_takaya
 		// データソースがnullの場合
 		if (ds == null) {
 			// InitialContextを初期化
