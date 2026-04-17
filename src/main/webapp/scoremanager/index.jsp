@@ -15,5 +15,8 @@ location.href="/javaSystemDev_fix/scoremanager/Login.action";
 </head>
 <body>
 
+<%-- jspコメント追加_takaya --%>
+
+
 </body>
 </html>
