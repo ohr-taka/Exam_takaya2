@@ -24,5 +24,6 @@ public class LoginAction extends Action {
 		//JSPへフォワード 7
 		req.getRequestDispatcher("login.jsp").forward(req, res);
 		//javaコメント追加_takaya1
+		//javaコメント追加_tadashi1
 	}
 }
